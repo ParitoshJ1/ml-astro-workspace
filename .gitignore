@@ -1,0 +1,76 @@
+# ==========================================
+# ML, CV & Astronomy Workspace .gitignore
+# Protects against accidentally pushing huge
+# environments, datasets, weights, or cache.
+# ==========================================
+
+# Virtual environments & local portable tooling
+ml-astro/
+.tools/
+.venv/
+venv/
+env/
+ENV/
+
+# Raw & processed datasets (never commit large data files)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.hdf5
+*.fits
+*.fit
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Trained model weights & serialized artifacts
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.pkl
+*.pickle
+*.joblib
+*.safetensors
+*.weights
+
+# Large media / drone video frames
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Jupyter Notebook checkpoints & caches
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python bytecode & tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local environment files
+.env
+.env.*
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
